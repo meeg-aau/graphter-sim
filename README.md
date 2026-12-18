@@ -170,6 +170,12 @@ genomes and 2 metagenomes at 10X.
   a safety net. To skip error correction altogether, use
   `--spades_args=--only-assembler`. The graphs will then keep more
   error-induced tips and bubbles.
+
+  The filter bug is fixed upstream
+  ([ablab/spades#1604](https://github.com/ablab/spades/pull/1604), merged in
+  December 2026) but not yet in a SPAdes release (the latest is 4.3.0). Once a
+  release with the fix is on bioconda, the pipeline will go back to plain
+  metaSPAdes.
 * **IUPAC codes are resolved in the simulated reads.** Some NCBI assemblies
   contain IUPAC ambiguity codes (`R Y K M S W B D H V`; e.g. 342 in 9 of 100
   *H. pylori* genomes). InSilicoSeq and Badread copy them into the reads,
